@@ -27,11 +27,11 @@
 <!--START_SECTION:waka-->
 
 ```txt
-PHP                        63 hrs 12 mins        ███████░░░░░░░░░░░░░░░░░░   28.22 %
+PHP                        63 hrs 12 mins        ███████░░░░░░░░░░░░░░░░░░   28.20 %
 Other                      48 hrs 26 mins        █████▒░░░░░░░░░░░░░░░░░░░   21.62 %
-Blade Template             21 hrs 53 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.78 %
-Markdown                   21 hrs 44 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.71 %
-JavaScript                 19 hrs 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 %
+Blade Template             21 hrs 53 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.77 %
+Markdown                   21 hrs 44 mins        ██▒░░░░░░░░░░░░░░░░░░░░░░   09.70 %
+JavaScript                 19 hrs 7 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 %
 ```
 
 <!--END_SECTION:waka-->
